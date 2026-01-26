@@ -1,24 +1,26 @@
 🌐 Languages: [Türkçe](README.tr.md) | [English](README.md) | [Русский](README.ru.md) | [Кыргызча](README.ky.md)
 
-# OJS Kyrgyz Translation Project
+# OJS Kırgızca Çeviri Projesi
 
-## 📖 About
-This repository contains the **full Kyrgyz translation of Open Journal Systems (OJS)**.  
-Thousands of sentences and hundreds of pages have been carefully translated to make OJS fully accessible in Kyrgyz.
+## 📖 Proje Hakkında
+Bu repo, **Open Journal Systems (OJS)** platformunun **tam kapsamlı Kırgızca çevirisini** içermektedir.  
+Binlerce cümle ve yüzlerce sayfa üzerinde yürütülen titiz bir çalışma sonucunda, sistemin tüm menüleri, hata mesajları, e-posta şablonları ve modülleri Kırgızca’ya kazandırılmıştır.  
 
-## 👤 Translator
+## 👤 Çevirmen
 - **Dr. Mahmut Vural**  
-  Kyrgyz-Turkish Manas University  
-  Academic, expert in digital transformation and open-source systems.
+  Kırgızistan-Türkiye Manas Üniversitesi  
+  Akademisyen, dijital dönüşüm ve açık kaynak sistemler üzerine uzman.  
 
-## 🎯 Contributions
-- Strengthening Kyrgyz language presence in academic and digital ecosystems  
-- Enabling researchers and students to use OJS in their **native language**  
-- Supporting the democratization of scientific communication  
+## 🎯 Katkılar
+- Kırgızca’nın akademik ve dijital ekosistemdeki varlığını güçlendirmek  
+- Yerel araştırmacıların ve öğrencilerin OJS’yi **ana dillerinde** kullanabilmesini sağlamak  
+- Açık bilginin demokratikleşmesine katkı sunmak  
 
-## 📂 Content
-- `locale/ky_KG/` → All Kyrgyz language files  
-- Menus, error messages, email templates, modules  
+## 📂 İçerik
+- `locale/ky_KG/` → Tüm Kırgızca dil dosyaları  
+- Menü ve hata mesajları  
+- E-posta şablonları  
+- Sistem modülleri  
 
-## 🔑 License
-This project is shared under the **GNU GPL v2**, in compliance with PKP’s OJS license.
+## 🔑 Lisans
+Bu proje **GNU GPL v2** lisansı kapsamında paylaşılmaktadır.
