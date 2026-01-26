@@ -34,3 +34,5 @@ Bu proje **açık kaynak** olup, PKP’nin OJS lisans koşullarına uygun şekil
 
 ## 🔑 Lisans
 Bu proje, Public Knowledge Project (PKP) tarafından geliştirilen OJS’nin lisans koşullarına uygun olarak **GNU GPL v2** altında paylaşılmaktadır.
+
+“Dosyalar bu repository’de yer almaktadır”
