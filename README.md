@@ -18,7 +18,10 @@ Thousands of sentences and hundreds of pages have been carefully translated to m
 
 ## 📂 Content
 - `locale/ky_KG/` → All Kyrgyz language files  
-- Menus, error messages, email templates, modules  
+- Menus, error messages, email templates, modules
+
+## 📦 Current Version
+v1.0.0 – Full Kyrgyz translation of OJS
 
 ## 🔑 License
 This project is shared under the **GNU GPL v2**, in compliance with PKP’s OJS license.
