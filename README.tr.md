@@ -20,7 +20,10 @@ Binlerce cümle ve yüzlerce sayfa üzerinde yürütülen titiz bir çalışma s
 - `locale/ky_KG/` → Tüm Kırgızca dil dosyaları  
 - Menü ve hata mesajları  
 - E-posta şablonları  
-- Sistem modülleri  
+- Sistem modülleri
+
+## 📦 Güncel Version
+v3.5.0-3 – Full Kyrgyz translation of OJS
 
 ## 🔑 Lisans
 Bu proje **GNU GPL v2** lisansı kapsamında paylaşılmaktadır.
