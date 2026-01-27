@@ -17,7 +17,7 @@ Thousands of sentences and hundreds of pages have been carefully translated to m
 - Supporting the democratization of scientific communication  
 
 ## 📂 Content
-- `locale/ky_KG/` → All Kyrgyz language files  
+- `locale/ky` → All Kyrgyz language files  
 - Menus, error messages, email templates, modules
 
 ## 📦 Current Version
