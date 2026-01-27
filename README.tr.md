@@ -17,7 +17,7 @@ Binlerce cümle ve yüzlerce sayfa üzerinde yürütülen titiz bir çalışma s
 - Açık bilginin demokratikleşmesine katkı sunmak  
 
 ## 📂 İçerik
-- `locale/ky_KG/` → Tüm Kırgızca dil dosyaları  
+- `locale/ky` → Tüm Kırgızca dil dosyaları  
 - Menü ve hata mesajları  
 - E-posta şablonları  
 - Sistem modülleri
